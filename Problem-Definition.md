@@ -57,7 +57,7 @@ The problem to be solved is to design a portable vegetable cutter that can perfo
 
 The problem to be solved is to design a portable vegetable cutter that can perform two different chopping types. The vegetable cutter should be compact and lightweight, making it easy to transport and store. The two different chopping types should be selectable by the user, such as dicing and slicing.
 
-## Establish Functions
+## 1.5 Establish Functions
 
 |Sl. no|Functions|
 |-|-|
