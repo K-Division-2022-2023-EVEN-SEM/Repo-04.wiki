@@ -20,7 +20,7 @@ The problem to be solved is to design a portable vegetable cutter that can perfo
 |12|What is the weight of vegetables that the machine  should be designed to chop? | Below 25g|Constraint |
 |13| What are the two different types of chopping that you would like to see in a vegetable cutter?|Slicing and dicing |Function |
 
-# 1.2 Basic Survey and requirements
+## 1.2 Basic Survey and requirements
 
 |Sl. no| Observations from Survey | Requirements |
 |------|-|-|
